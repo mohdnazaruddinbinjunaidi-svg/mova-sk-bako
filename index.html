@@ -1,42 +1,58 @@
+
 <!doctype html>
 <html lang="ms">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#075e68">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="MOVA">
-<meta name="description" content="MOVA – Sistem Makluman Keberadaan Staf SK Bako">
-<link rel="manifest" href="/manifest.json">
-<link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="icon" href="/icons/icon-192.png">
-<title>MOVA – SK BAKO</title>
-<style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Arial,sans-serif;background:#f2f7f7;color:#15383c;display:flex;flex-direction:column}
-header{display:flex;align-items:center;gap:12px;padding:12px 16px;background:#075e68;color:white}header img{width:54px;height:54px;object-fit:contain;background:white;border-radius:9px}
-.brand{font-size:22px;font-weight:800}.sub{font-size:12px;margin-top:3px}
-main{width:min(92%,480px);margin:34px auto;padding:26px 22px;background:white;border-radius:18px;box-shadow:0 5px 22px #1233;text-align:center}
-.crest{width:132px;height:132px;object-fit:contain;margin:0 auto 14px}h1{margin:8px 0;color:#075e68;font-size:27px}
-p{font-size:14px;line-height:1.55;color:#425b5e}a.open{display:block;margin:22px auto 12px;padding:16px 18px;background:#075e68;color:white;text-decoration:none;font-weight:700;border-radius:12px;font-size:16px}
-.small{font-size:12px;color:#637a7d}footer{margin:auto auto 18px;text-align:center;font-size:11px;color:#708589}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MOVA SK Bako</title>
+  <meta name="theme-color" content="#123b63">
+  <meta name="description" content="Sistem Makluman Keberadaan Staf SK Bako">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/icons/icon-192.png">
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: Arial, sans-serif;
+      background: #f3f6fa;
+      color: #123b63;
+    }
+    main {
+      text-align: center;
+      padding: 28px;
+      max-width: 420px;
+    }
+    img {
+      width: 128px;
+      height: 128px;
+      object-fit: contain;
+      border-radius: 20px;
+    }
+    h1 { margin: 16px 0 8px; }
+    p { color: #526477; line-height: 1.5; }
+    a {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 14px 24px;
+      background: #123b63;
+      color: white;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
 </head>
 <body>
-<header><img src="/icons/icon-192.png" alt="Logo SK Bako"><div><div class="brand">MOVA</div><div class="sub">SK BAKO · Sistem Makluman Keberadaan Staf</div></div></header>
-<main>
-<img class="crest" src="/icons/icon-192.png" alt="Logo rasmi SK Bako">
-<h1>Membuka Sistem MOVA…</h1>
-<p>Anda sedang dibawa terus ke Dashboard Sistem Makluman Keberadaan Staf SK Bako.</p>
-<a class="open" href="https://script.google.com/a/macros/moe-dl.edu.my/s/AKfycbz6zkPFwnoejMYRiDdf8NHZ38y15YaDZh-o0cqmBbdmEBuq77pqlaI97OuFbONGmSSpRQ/exec">BUKA DASHBOARD MOVA</a>
-<p class="small">Jika diminta, log masuk menggunakan akaun DELIMa / MOE.</p>
-</main>
-<footer>© SK Bako · MOVA</footer>
-<script>
-const appUrl = 'https://script.google.com/a/macros/moe-dl.edu.my/s/AKfycbz6zkPFwnoejMYRiDdf8NHZ38y15YaDZh-o0cqmBbdmEBuq77pqlaI97OuFbONGmSSpRQ/exec';
-window.addEventListener('load', () => {
-  setTimeout(() => { window.location.replace(appUrl); }, 900);
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('/service-worker.js').catch(() => {});
-});
-</script>
-</body></html>
+  <main>
+    <img src="/icons/icon-192.png" alt="Logo SK Bako">
+    <h1>MOVA SK Bako</h1>
+    <p>Sistem Makluman Keberadaan Staf SK Bako</p>
+    <a href="https://script.google.com/a/macros/moe-dl.edu.my/s/AKfycbz6zkPFwnoejMYRiDdf8NHZ38y15YaDZh-o0cqmBbdmEBuq77pqlaI97OuFbONGmSSpRQ/exec">
+      Buka Dashboard MOVA
+    </a>
+  </main>
+</body>
+</html>
