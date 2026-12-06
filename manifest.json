@@ -1,14 +1,14 @@
+
 {
   "id": "/",
-  "name": "MOVA – SK BAKO",
-  "short_name": "MOVA",
-  "description": "Monitoring, Observation, Verification & Attendance – SK Bako",
-  "start_url": "/",
+  "name": "MOVA SK Bako",
+  "short_name": "MOVA SK Bako",
+  "description": "Sistem Makluman Keberadaan Staf SK Bako",
+  "start_url": "/?launch=1",
   "scope": "/",
   "display": "standalone",
-  "orientation": "any",
-  "background_color": "#f2f7f7",
-  "theme_color": "#075e68",
+  "background_color": "#ffffff",
+  "theme_color": "#123b63",
   "icons": [
     {
       "src": "/icons/icon-192.png",
